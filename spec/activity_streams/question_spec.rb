@@ -79,8 +79,8 @@ RSpec.describe ActivityStreams::Question do
     expect(question.closed).to be_nil
     expect(question.one_of.map(&:name)).to eq(%w[Tabs Spaces])
     expect(question.one_of.map(&:type)).to eq(%w[Note Note])
-    expect(question.one_of.first.replies.type).to eq('Collection')
-    expect(question.one_of.first.replies.additional_properties).to eq(totalItems: 3)
+    expect(question.one_of.first.replies).to be_a(ActivityStreams::Collection)
+    expect(question.one_of.first.replies.total_items).to eq(3)
     expect(question.additional_properties).to eq({})
   end
 
