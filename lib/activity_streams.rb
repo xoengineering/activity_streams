@@ -33,6 +33,7 @@ require_relative 'activity_streams/offer'
 require_relative 'activity_streams/invite'
 require_relative 'activity_streams/arrive'
 require_relative 'activity_streams/travel'
+require_relative 'activity_streams/question'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.

@@ -68,6 +68,7 @@ module ActivityStreams
       when 'Move'                 then ActivityStreams::Move
       when 'Object'               then ActivityStreams::Object
       when 'Offer'                then ActivityStreams::Offer
+      when 'Question'             then ActivityStreams::Question
       when 'Read'                 then ActivityStreams::Read
       when 'Reject'               then ActivityStreams::Reject
       when 'Remove'               then ActivityStreams::Remove
