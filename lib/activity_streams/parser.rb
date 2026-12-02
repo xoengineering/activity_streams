@@ -75,6 +75,7 @@ module ActivityStreams
       when 'Note'                 then ActivityStreams::Note
       when 'Object'               then ActivityStreams::Object
       when 'Offer'                then ActivityStreams::Offer
+      when 'OrderedCollection'    then ActivityStreams::OrderedCollection
       when 'Page'                 then ActivityStreams::Page
       when 'Place'                then ActivityStreams::Place
       when 'Profile'              then ActivityStreams::Profile

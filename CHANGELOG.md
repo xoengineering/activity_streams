@@ -31,3 +31,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Relationship` with `object`, `relationship`, and `subject`
 - `ActivityStreams::Tombstone` with `deleted` and `formerType`
 - `ActivityStreams::Collection` with `current`, `first`, `items`, `last`, and `totalItems`
+- `ActivityStreams::OrderedCollection` with `orderedItems`
