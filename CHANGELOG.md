@@ -17,3 +17,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Activity`
 - `ActivityStreams::IntransitiveActivity`
 - Activity types: Create, Update, Delete
+- Activity types: Follow, Accept, Reject, TentativeAccept, TentativeReject

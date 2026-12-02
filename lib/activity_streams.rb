@@ -9,6 +9,11 @@ require_relative 'activity_streams/intransitive_activity'
 require_relative 'activity_streams/create'
 require_relative 'activity_streams/update'
 require_relative 'activity_streams/delete'
+require_relative 'activity_streams/follow'
+require_relative 'activity_streams/accept'
+require_relative 'activity_streams/tentative_accept'
+require_relative 'activity_streams/reject'
+require_relative 'activity_streams/tentative_reject'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.
