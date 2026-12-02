@@ -25,3 +25,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Question` with `anyOf`, `closed`, `oneOf`, and Mastodon's `votersCount`
 - `ActivityStreams::Document` with `height`, `width`, and Mastodon's `blurhash` and `focalPoint`
 - Document types: Audio, Image, Page, Video
+- Object types: Article, Event, Note
