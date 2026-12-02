@@ -34,6 +34,11 @@ require_relative 'activity_streams/invite'
 require_relative 'activity_streams/arrive'
 require_relative 'activity_streams/travel'
 require_relative 'activity_streams/question'
+require_relative 'activity_streams/document'
+require_relative 'activity_streams/audio'
+require_relative 'activity_streams/image'
+require_relative 'activity_streams/page'
+require_relative 'activity_streams/video'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.

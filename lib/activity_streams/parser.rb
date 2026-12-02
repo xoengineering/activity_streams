@@ -51,13 +51,16 @@ module ActivityStreams
       when 'Add'                  then ActivityStreams::Add
       when 'Announce'             then ActivityStreams::Announce
       when 'Arrive'               then ActivityStreams::Arrive
+      when 'Audio'                then ActivityStreams::Audio
       when 'Block'                then ActivityStreams::Block
       when 'Create'               then ActivityStreams::Create
       when 'Delete'               then ActivityStreams::Delete
       when 'Dislike'              then ActivityStreams::Dislike
+      when 'Document'             then ActivityStreams::Document
       when 'Flag'                 then ActivityStreams::Flag
       when 'Follow'               then ActivityStreams::Follow
       when 'Ignore'               then ActivityStreams::Ignore
+      when 'Image'                then ActivityStreams::Image
       when 'IntransitiveActivity' then ActivityStreams::IntransitiveActivity
       when 'Invite'               then ActivityStreams::Invite
       when 'Join'                 then ActivityStreams::Join
@@ -68,6 +71,7 @@ module ActivityStreams
       when 'Move'                 then ActivityStreams::Move
       when 'Object'               then ActivityStreams::Object
       when 'Offer'                then ActivityStreams::Offer
+      when 'Page'                 then ActivityStreams::Page
       when 'Question'             then ActivityStreams::Question
       when 'Read'                 then ActivityStreams::Read
       when 'Reject'               then ActivityStreams::Reject
@@ -77,6 +81,7 @@ module ActivityStreams
       when 'Travel'               then ActivityStreams::Travel
       when 'Undo'                 then ActivityStreams::Undo
       when 'Update'               then ActivityStreams::Update
+      when 'Video'                then ActivityStreams::Video
       when 'View'                 then ActivityStreams::View
       end
     end
