@@ -37,3 +37,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Actor` abstract base with ActivityPub, Security (`publicKey`), and Mastodon actor properties
 - Actor types: Application, Group, Organization, Person, Service
 - Link types: Hashtag, Mention
+- Mastodon extension types: `ActivityStreams::Emoji`, and `ActivityStreams::PropertyValue` with `value`

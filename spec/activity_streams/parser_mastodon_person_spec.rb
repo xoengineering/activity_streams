@@ -42,10 +42,18 @@ RSpec.describe ActivityStreams::Parser do
       expect(person.image.media_type).to eq('image/jpeg')
     end
 
-    it 'keeps the tag and attachment types' do
-      expect(person.tag.map(&:type)).to eq(%w[Emoji])
-      expect(person.attachment.map(&:type)).to eq(%w[PropertyValue PropertyValue])
+    it 'parses the tag as an Emoji' do
+      emoji = person.tag.first
+
+      expect(emoji).to be_a(ActivityStreams::Emoji)
+      expect(emoji.name).to eq(':blobcat:')
+      expect(emoji.icon).to be_a(ActivityStreams::Image)
+    end
+
+    it 'parses the attachments as PropertyValues' do
+      expect(person.attachment).to all(be_a(ActivityStreams::PropertyValue))
       expect(person.attachment.map(&:name)).to eq(%w[Website Pronouns])
+      expect(person.attachment.last.value).to eq('she/her')
     end
 
     it 'round-trips to the same JSON' do

@@ -61,6 +61,7 @@ module ActivityStreams
       when 'Delete'                then ActivityStreams::Delete
       when 'Dislike'               then ActivityStreams::Dislike
       when 'Document'              then ActivityStreams::Document
+      when 'Emoji'                 then ActivityStreams::Emoji
       when 'Event'                 then ActivityStreams::Event
       when 'Flag'                  then ActivityStreams::Flag
       when 'Follow'                then ActivityStreams::Follow
@@ -87,6 +88,7 @@ module ActivityStreams
       when 'Person'                then ActivityStreams::Person
       when 'Place'                 then ActivityStreams::Place
       when 'Profile'               then ActivityStreams::Profile
+      when 'PropertyValue'         then ActivityStreams::PropertyValue
       when 'Question'              then ActivityStreams::Question
       when 'Read'                  then ActivityStreams::Read
       when 'Reject'                then ActivityStreams::Reject
