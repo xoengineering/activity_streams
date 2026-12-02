@@ -15,3 +15,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams.parse` for JSON strings and hashes, preserving unknown properties
 - `ActivityStreams::Link`
 - `ActivityStreams::Activity`
+- `ActivityStreams::IntransitiveActivity`
