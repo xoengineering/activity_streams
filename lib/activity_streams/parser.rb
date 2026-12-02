@@ -50,6 +50,7 @@ module ActivityStreams
       when 'Activity'              then ActivityStreams::Activity
       when 'Add'                   then ActivityStreams::Add
       when 'Announce'              then ActivityStreams::Announce
+      when 'Application'           then ActivityStreams::Application
       when 'Arrive'                then ActivityStreams::Arrive
       when 'Article'               then ActivityStreams::Article
       when 'Audio'                 then ActivityStreams::Audio
@@ -63,6 +64,7 @@ module ActivityStreams
       when 'Event'                 then ActivityStreams::Event
       when 'Flag'                  then ActivityStreams::Flag
       when 'Follow'                then ActivityStreams::Follow
+      when 'Group'                 then ActivityStreams::Group
       when 'Ignore'                then ActivityStreams::Ignore
       when 'Image'                 then ActivityStreams::Image
       when 'IntransitiveActivity'  then ActivityStreams::IntransitiveActivity
@@ -78,7 +80,9 @@ module ActivityStreams
       when 'Offer'                 then ActivityStreams::Offer
       when 'OrderedCollection'     then ActivityStreams::OrderedCollection
       when 'OrderedCollectionPage' then ActivityStreams::OrderedCollectionPage
+      when 'Organization'          then ActivityStreams::Organization
       when 'Page'                  then ActivityStreams::Page
+      when 'Person'                then ActivityStreams::Person
       when 'Place'                 then ActivityStreams::Place
       when 'Profile'               then ActivityStreams::Profile
       when 'Question'              then ActivityStreams::Question
@@ -86,6 +90,7 @@ module ActivityStreams
       when 'Reject'                then ActivityStreams::Reject
       when 'Relationship'          then ActivityStreams::Relationship
       when 'Remove'                then ActivityStreams::Remove
+      when 'Service'               then ActivityStreams::Service
       when 'TentativeAccept'       then ActivityStreams::TentativeAccept
       when 'TentativeReject'       then ActivityStreams::TentativeReject
       when 'Tombstone'             then ActivityStreams::Tombstone

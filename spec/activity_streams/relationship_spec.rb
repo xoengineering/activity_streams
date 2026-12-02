@@ -36,9 +36,9 @@ RSpec.describe ActivityStreams::Relationship do
       'subject'      => { 'type' => 'Person', 'name' => 'Alice' }
     )
 
-    expect(relationship.object).to eq(ActivityStreams::Object.new(name: 'Bob', type: 'Person'))
+    expect(relationship.object).to eq(ActivityStreams::Person.new(name: 'Bob'))
     expect(relationship.relationship).to eq('http://purl.org/vocab/relationship/acquaintanceOf')
-    expect(relationship.subject).to eq(ActivityStreams::Object.new(name: 'Alice', type: 'Person'))
+    expect(relationship.subject).to eq(ActivityStreams::Person.new(name: 'Alice'))
     expect(relationship.additional_properties).to eq({})
   end
 end

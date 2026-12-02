@@ -26,7 +26,7 @@ RSpec.describe ActivityStreams::Profile do
       'describes' => { 'type' => 'Person', 'name' => 'Alice' }
     )
 
-    expect(profile.describes).to eq(ActivityStreams::Object.new(name: 'Alice', type: 'Person'))
+    expect(profile.describes).to eq(ActivityStreams::Person.new(name: 'Alice'))
     expect(profile.additional_properties).to eq({})
   end
 end
