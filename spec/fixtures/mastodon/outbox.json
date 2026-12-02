@@ -1,0 +1,8 @@
+{
+  "@context": "https://www.w3.org/ns/activitystreams",
+  "id": "https://example.com/users/alice/outbox",
+  "type": "OrderedCollection",
+  "totalItems": 1234,
+  "first": "https://example.com/users/alice/outbox?page=true",
+  "last": "https://example.com/users/alice/outbox?min_id=0&page=true"
+}

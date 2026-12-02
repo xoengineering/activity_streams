@@ -1,0 +1,80 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ostatus": "http://ostatus.org#",
+      "atomUri": "ostatus:atomUri",
+      "inReplyToAtomUri": "ostatus:inReplyToAtomUri",
+      "conversation": "ostatus:conversation",
+      "sensitive": "as:sensitive",
+      "toot": "http://joinmastodon.org/ns#",
+      "votersCount": "toot:votersCount"
+    }
+  ],
+  "id": "https://example.com/users/alice/outbox?page=true",
+  "type": "OrderedCollectionPage",
+  "next": "https://example.com/users/alice/outbox?max_id=113571234567890100&page=true",
+  "prev": "https://example.com/users/alice/outbox?min_id=113571234567890123&page=true",
+  "partOf": "https://example.com/users/alice/outbox",
+  "orderedItems": [
+    {
+      "id": "https://example.com/users/alice/statuses/113571234567890123/activity",
+      "type": "Create",
+      "actor": "https://example.com/users/alice",
+      "published": "2026-11-30T18:24:05Z",
+      "to": [
+        "https://www.w3.org/ns/activitystreams#Public"
+      ],
+      "cc": [
+        "https://example.com/users/alice/followers"
+      ],
+      "object": {
+        "id": "https://example.com/users/alice/statuses/113571234567890123",
+        "type": "Note",
+        "published": "2026-11-30T18:24:05Z",
+        "url": "https://example.com/@alice/113571234567890123",
+        "attributedTo": "https://example.com/users/alice",
+        "to": [
+          "https://www.w3.org/ns/activitystreams#Public"
+        ],
+        "cc": [
+          "https://example.com/users/alice/followers"
+        ],
+        "sensitive": false,
+        "atomUri": "https://example.com/users/alice/statuses/113571234567890123",
+        "inReplyToAtomUri": null,
+        "conversation": "tag:example.com,2026-11-30:objectId=4567890:objectType=Conversation",
+        "content": "<p>Good evening, fediverse.</p>",
+        "contentMap": {
+          "en": "<p>Good evening, fediverse.</p>"
+        },
+        "attachment": [],
+        "tag": [],
+        "replies": {
+          "id": "https://example.com/users/alice/statuses/113571234567890123/replies",
+          "type": "Collection",
+          "first": {
+            "type": "CollectionPage",
+            "next": "https://example.com/users/alice/statuses/113571234567890123/replies?only_other_accounts=true&page=true",
+            "partOf": "https://example.com/users/alice/statuses/113571234567890123/replies",
+            "items": []
+          }
+        }
+      }
+    },
+    {
+      "id": "https://example.com/users/alice/statuses/113571234567890110/activity",
+      "type": "Announce",
+      "actor": "https://example.com/users/alice",
+      "published": "2026-11-30T17:02:41Z",
+      "to": [
+        "https://www.w3.org/ns/activitystreams#Public"
+      ],
+      "cc": [
+        "https://example.org/users/bob",
+        "https://example.com/users/alice/followers"
+      ],
+      "object": "https://example.org/users/bob/statuses/987654321"
+    }
+  ]
+}
