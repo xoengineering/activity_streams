@@ -14,6 +14,10 @@ require_relative 'activity_streams/accept'
 require_relative 'activity_streams/tentative_accept'
 require_relative 'activity_streams/reject'
 require_relative 'activity_streams/tentative_reject'
+require_relative 'activity_streams/like'
+require_relative 'activity_streams/dislike'
+require_relative 'activity_streams/announce'
+require_relative 'activity_streams/undo'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.
