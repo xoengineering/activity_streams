@@ -48,6 +48,7 @@ module ActivityStreams
       case name
       when 'Accept'               then ActivityStreams::Accept
       when 'Activity'             then ActivityStreams::Activity
+      when 'Add'                  then ActivityStreams::Add
       when 'Announce'             then ActivityStreams::Announce
       when 'Create'               then ActivityStreams::Create
       when 'Delete'               then ActivityStreams::Delete
@@ -56,8 +57,10 @@ module ActivityStreams
       when 'IntransitiveActivity' then ActivityStreams::IntransitiveActivity
       when 'Like'                 then ActivityStreams::Like
       when 'Link'                 then ActivityStreams::Link
+      when 'Move'                 then ActivityStreams::Move
       when 'Object'               then ActivityStreams::Object
       when 'Reject'               then ActivityStreams::Reject
+      when 'Remove'               then ActivityStreams::Remove
       when 'TentativeAccept'      then ActivityStreams::TentativeAccept
       when 'TentativeReject'      then ActivityStreams::TentativeReject
       when 'Undo'                 then ActivityStreams::Undo
