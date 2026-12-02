@@ -75,6 +75,7 @@ module ActivityStreams
       when 'Object'               then ActivityStreams::Object
       when 'Offer'                then ActivityStreams::Offer
       when 'Page'                 then ActivityStreams::Page
+      when 'Place'                then ActivityStreams::Place
       when 'Question'             then ActivityStreams::Question
       when 'Read'                 then ActivityStreams::Read
       when 'Reject'               then ActivityStreams::Reject
