@@ -225,12 +225,15 @@ module ActivityStreams
       @url                   = url
     end
 
+    # Additional properties keep their nils (they're written back as given).
     def to_h
+      serialized_additional_properties = additional_properties.transform_values { serializer.serialize it }
+
       leading_properties
         .merge(properties.sort.to_h)
         .transform_values { serializer.serialize it }
         .compact
-        .merge(additional_properties)
+        .merge(serialized_additional_properties)
     end
 
     def to_json(*)

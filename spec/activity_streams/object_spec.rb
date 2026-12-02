@@ -153,6 +153,17 @@ RSpec.describe ActivityStreams::Object do
 
       expect(object.to_h).to eq(id: 'x', type: 'Object', atomUri: 'https://example.com/atom')
     end
+
+    it 'serializes objects and times in additional properties' do
+      object = described_class.new(
+        additional_properties: {
+          customTime:   Time.utc(2026, 1, 2),
+          customObject: described_class.new(id: 'y')
+        }
+      )
+
+      expect(object.to_h).to eq(type: 'Object', customTime: '2026-01-02T00:00:00Z', customObject: { id: 'y', type: 'Object' })
+    end
   end
 
   describe '#to_json' do

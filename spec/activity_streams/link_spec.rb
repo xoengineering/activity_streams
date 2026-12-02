@@ -47,6 +47,12 @@ RSpec.describe ActivityStreams::Link do
     expect(object.to_h[:url]).to eq([{ href: 'https://example.com', mediaType: 'text/html', type: 'Link' }])
   end
 
+  it 'serializes times in additional properties' do
+    link = described_class.new(additional_properties: { customTime: Time.utc(2026, 1, 2) })
+
+    expect(link.to_h).to eq(type: 'Link', customTime: '2026-01-02T00:00:00Z')
+  end
+
   it 'round-trips through JSON' do
     input = { 'type' => 'Link', 'href' => 'https://example.com', 'rel' => 'alternate', 'extra' => 1 }
 
