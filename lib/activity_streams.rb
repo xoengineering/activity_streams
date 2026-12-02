@@ -24,6 +24,15 @@ require_relative 'activity_streams/move'
 require_relative 'activity_streams/ignore'
 require_relative 'activity_streams/block'
 require_relative 'activity_streams/flag'
+require_relative 'activity_streams/join'
+require_relative 'activity_streams/leave'
+require_relative 'activity_streams/listen'
+require_relative 'activity_streams/read'
+require_relative 'activity_streams/view'
+require_relative 'activity_streams/offer'
+require_relative 'activity_streams/invite'
+require_relative 'activity_streams/arrive'
+require_relative 'activity_streams/travel'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.

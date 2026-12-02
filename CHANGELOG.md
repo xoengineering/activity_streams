@@ -21,3 +21,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Activity types: Like, Dislike, Announce, Undo
 - Activity types: Add, Remove, Move
 - Activity types: Ignore, Block, Flag
+- Activity types: Join, Leave, Listen, Read, View, Offer, Invite, Arrive, Travel
