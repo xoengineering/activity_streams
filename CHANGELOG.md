@@ -38,3 +38,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Actor types: Application, Group, Organization, Person, Service
 - Link types: Hashtag, Mention
 - Mastodon extension types: `ActivityStreams::Emoji`, and `ActivityStreams::PropertyValue` with `value`
+- `ActivityStreams::Context` with `ACTIVITY_STREAMS`, `SECURITY`, `MASTODON_EXTENSIONS`, and `MASTODON` JSON-LD contexts
