@@ -34,3 +34,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::OrderedCollection` with `orderedItems`
 - `ActivityStreams::CollectionPage` with `next`, `partOf`, and `prev` (Ruby: `next_page`, `part_of`, `previous_page`)
 - `ActivityStreams::OrderedCollectionPage` with CollectionPage's properties and `startIndex`
+- `ActivityStreams::Actor` abstract base with ActivityPub, Security (`publicKey`), and Mastodon actor properties
