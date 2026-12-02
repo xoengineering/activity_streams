@@ -55,6 +55,7 @@ module ActivityStreams
       when 'Audio'                then ActivityStreams::Audio
       when 'Block'                then ActivityStreams::Block
       when 'Collection'           then ActivityStreams::Collection
+      when 'CollectionPage'       then ActivityStreams::CollectionPage
       when 'Create'               then ActivityStreams::Create
       when 'Delete'               then ActivityStreams::Delete
       when 'Dislike'              then ActivityStreams::Dislike

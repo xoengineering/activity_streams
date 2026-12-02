@@ -32,3 +32,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Tombstone` with `deleted` and `formerType`
 - `ActivityStreams::Collection` with `current`, `first`, `items`, `last`, and `totalItems`
 - `ActivityStreams::OrderedCollection` with `orderedItems`
+- `ActivityStreams::CollectionPage` with `next`, `partOf`, and `prev` (Ruby: `next_page`, `part_of`, `previous_page`)
