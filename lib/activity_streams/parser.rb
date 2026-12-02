@@ -76,12 +76,15 @@ module ActivityStreams
       when 'Offer'                then ActivityStreams::Offer
       when 'Page'                 then ActivityStreams::Page
       when 'Place'                then ActivityStreams::Place
+      when 'Profile'              then ActivityStreams::Profile
       when 'Question'             then ActivityStreams::Question
       when 'Read'                 then ActivityStreams::Read
       when 'Reject'               then ActivityStreams::Reject
+      when 'Relationship'         then ActivityStreams::Relationship
       when 'Remove'               then ActivityStreams::Remove
       when 'TentativeAccept'      then ActivityStreams::TentativeAccept
       when 'TentativeReject'      then ActivityStreams::TentativeReject
+      when 'Tombstone'            then ActivityStreams::Tombstone
       when 'Travel'               then ActivityStreams::Travel
       when 'Undo'                 then ActivityStreams::Undo
       when 'Update'               then ActivityStreams::Update

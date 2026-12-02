@@ -27,3 +27,6 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Document types: Audio, Image, Page, Video
 - Object types: Article, Event, Note
 - `ActivityStreams::Place` with `accuracy`, `altitude`, `latitude`, `longitude`, `radius`, and `units`
+- `ActivityStreams::Profile` with `describes`
+- `ActivityStreams::Relationship` with `object`, `relationship`, and `subject`
+- `ActivityStreams::Tombstone` with `deleted` and `formerType`
