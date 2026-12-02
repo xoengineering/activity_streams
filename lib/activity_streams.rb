@@ -4,6 +4,7 @@ require_relative 'activity_streams/serializer'
 require_relative 'activity_streams/parser'
 require_relative 'activity_streams/object'
 require_relative 'activity_streams/link'
+require_relative 'activity_streams/activity'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.
