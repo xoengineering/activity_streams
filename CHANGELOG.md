@@ -13,3 +13,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Object` with all core ActivityStreams 2.0 Object properties
 - `#to_h` / `#to_json` serialization (camelCase keys, nils removed, `Time` → ISO 8601)
 - `ActivityStreams.parse` for JSON strings and hashes, preserving unknown properties
+- `ActivityStreams::Link`

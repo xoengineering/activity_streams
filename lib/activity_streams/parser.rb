@@ -34,8 +34,21 @@ module ActivityStreams
       class_for(hash[:type]).from_h hash, parser: self
     end
 
-    def class_for _type
+    # `type` may be a string or an array of strings. The first known type wins.
+    def class_for type
+      Array(type).each do |name|
+        klass = class_named name
+        return klass if klass
+      end
+
       ActivityStreams::Object
+    end
+
+    def class_named name
+      case name
+      when 'Link'   then ActivityStreams::Link
+      when 'Object' then ActivityStreams::Object
+      end
     end
 
     def normalize input

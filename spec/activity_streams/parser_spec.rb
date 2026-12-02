@@ -71,6 +71,13 @@ RSpec.describe ActivityStreams::Parser do
       expect(object.type).to eq('SomethingNew')
     end
 
+    it 'uses the first known type when type is an array' do
+      object = parser.parse('type' => %w[SomethingNew Link], 'href' => 'https://example.com')
+
+      expect(object).to be_a(ActivityStreams::Link)
+      expect(object.type).to eq(%w[SomethingNew Link])
+    end
+
     it 'round-trips to the same hash' do
       input = {
         '@context'     => 'https://www.w3.org/ns/activitystreams',
