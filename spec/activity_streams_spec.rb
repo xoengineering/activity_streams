@@ -1,11 +1,9 @@
-# frozen_string_literal: true
-
 RSpec.describe ActivityStreams do
-  it "has a version number" do
-    expect(ActivityStreams::VERSION).not_to be nil
+  it 'has a version number' do
+    expect(described_class::VERSION).not_to be_nil
   end
 
-  it "does something useful" do
-    expect(false).to eq(true)
+  it 'has a semver version' do
+    expect(described_class::VERSION).to match(/\A\d+\.\d+\.\d+\z/)
   end
 end
