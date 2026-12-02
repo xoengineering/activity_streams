@@ -47,9 +47,12 @@ module ActivityStreams
     def class_named name
       case name
       when 'Activity'             then ActivityStreams::Activity
+      when 'Create'               then ActivityStreams::Create
+      when 'Delete'               then ActivityStreams::Delete
       when 'IntransitiveActivity' then ActivityStreams::IntransitiveActivity
       when 'Link'                 then ActivityStreams::Link
       when 'Object'               then ActivityStreams::Object
+      when 'Update'               then ActivityStreams::Update
       end
     end
 

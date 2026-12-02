@@ -16,3 +16,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::Link`
 - `ActivityStreams::Activity`
 - `ActivityStreams::IntransitiveActivity`
+- Activity types: Create, Update, Delete

@@ -6,6 +6,9 @@ require_relative 'activity_streams/object'
 require_relative 'activity_streams/link'
 require_relative 'activity_streams/activity'
 require_relative 'activity_streams/intransitive_activity'
+require_relative 'activity_streams/create'
+require_relative 'activity_streams/update'
+require_relative 'activity_streams/delete'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.
