@@ -16,7 +16,7 @@ RSpec.describe ActivityStreams::Collection do
       current:     'https://example.com/collection?page=2',
       first:       'https://example.com/collection?page=1',
       id:          'https://example.com/collection',
-      items:       [ActivityStreams::Object.new(name: 'One', type: 'Note')],
+      items:       [ActivityStreams::Note.new(name: 'One')],
       last:        'https://example.com/collection?page=3',
       total_items: 1
     )

@@ -13,7 +13,7 @@ RSpec.describe ActivityStreams::OrderedCollection do
 
   it 'serializes orderedItems alongside collection properties' do
     collection = described_class.new(
-      ordered_items: [ActivityStreams::Object.new(name: 'One', type: 'Note'), 'https://example.com/objects/2'],
+      ordered_items: [ActivityStreams::Note.new(name: 'One'), 'https://example.com/objects/2'],
       total_items:   2
     )
 

@@ -38,8 +38,8 @@ RSpec.describe ActivityStreams::Question do
     question = described_class.new(
       actor:        'https://example.com/users/alice',
       any_of:       [
-        ActivityStreams::Object.new(name: 'Red', type: 'Note'),
-        ActivityStreams::Object.new(name: 'Blue', type: 'Note')
+        ActivityStreams::Note.new(name: 'Red'),
+        ActivityStreams::Note.new(name: 'Blue')
       ],
       closed:       '2026-12-03T00:00:00Z',
       id:           'https://example.com/questions/1',
@@ -60,7 +60,7 @@ RSpec.describe ActivityStreams::Question do
   end
 
   it 'serializes oneOf' do
-    question = described_class.new(one_of: [ActivityStreams::Object.new(name: 'Yes', type: 'Note')])
+    question = described_class.new(one_of: [ActivityStreams::Note.new(name: 'Yes')])
 
     expect(question.to_h).to eq(
       oneOf: [{ name: 'Yes', type: 'Note' }],

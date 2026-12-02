@@ -12,7 +12,7 @@ RSpec.describe ActivityStreams::Profile do
   end
 
   it 'serializes describes' do
-    profile = described_class.new(describes: ActivityStreams::Object.new(name: 'Alice', type: 'Person'))
+    profile = described_class.new(describes: ActivityStreams::Person.new(name: 'Alice'))
 
     expect(profile.to_h).to eq(
       describes: { name: 'Alice', type: 'Person' },
