@@ -20,3 +20,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Activity types: Follow, Accept, Reject, TentativeAccept, TentativeReject
 - Activity types: Like, Dislike, Announce, Undo
 - Activity types: Add, Remove, Move
+- Activity types: Ignore, Block, Flag

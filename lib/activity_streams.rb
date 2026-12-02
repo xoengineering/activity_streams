@@ -21,6 +21,9 @@ require_relative 'activity_streams/undo'
 require_relative 'activity_streams/add'
 require_relative 'activity_streams/remove'
 require_relative 'activity_streams/move'
+require_relative 'activity_streams/ignore'
+require_relative 'activity_streams/block'
+require_relative 'activity_streams/flag'
 
 module ActivityStreams
   # Parse ActivityStreams JSON into an ActivityStreams object.

@@ -50,10 +50,13 @@ module ActivityStreams
       when 'Activity'             then ActivityStreams::Activity
       when 'Add'                  then ActivityStreams::Add
       when 'Announce'             then ActivityStreams::Announce
+      when 'Block'                then ActivityStreams::Block
       when 'Create'               then ActivityStreams::Create
       when 'Delete'               then ActivityStreams::Delete
       when 'Dislike'              then ActivityStreams::Dislike
+      when 'Flag'                 then ActivityStreams::Flag
       when 'Follow'               then ActivityStreams::Follow
+      when 'Ignore'               then ActivityStreams::Ignore
       when 'IntransitiveActivity' then ActivityStreams::IntransitiveActivity
       when 'Like'                 then ActivityStreams::Like
       when 'Link'                 then ActivityStreams::Link
