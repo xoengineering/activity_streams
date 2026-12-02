@@ -15,6 +15,102 @@ module ActivityStreams
   class Object
     TYPE = 'Object'.freeze
 
+    # Build an object from a JSON-shaped hash with symbol keys.
+    # Most callers want ActivityStreams.parse instead.
+    #
+    # @param hash [Hash] camelCase symbol keys
+    # @param parser [Parser] used to parse nested values
+    def self.from_h hash, parser: Parser.new
+      new(**attributes_from(hash, parser:))
+    end
+
+    # JSON property names this class understands. Anything else goes in additional_properties.
+    # Subclasses add their own with `super + [...]`.
+    def self.property_names
+      %i[
+        @context
+        attachment
+        attributedTo
+        audience
+        bcc
+        bto
+        cc
+        content
+        contentMap
+        context
+        duration
+        endTime
+        generator
+        icon
+        id
+        image
+        inReplyTo
+        likes
+        location
+        mediaType
+        name
+        nameMap
+        preview
+        published
+        replies
+        sensitive
+        shares
+        source
+        startTime
+        summary
+        summaryMap
+        tag
+        to
+        type
+        updated
+        url
+      ]
+    end
+
+    # Keyword arguments for `new`, read from a JSON-shaped hash.
+    # Subclasses add their own with `super.merge(...)`.
+    def self.attributes_from hash, parser:
+      {
+        additional_properties: hash.except(*property_names),
+        attachment:            parser.parse_value(hash[:attachment]),
+        attributed_to:         parser.parse_value(hash[:attributedTo]),
+        audience:              parser.parse_value(hash[:audience]),
+        bcc:                   parser.parse_value(hash[:bcc]),
+        bto:                   parser.parse_value(hash[:bto]),
+        cc:                    parser.parse_value(hash[:cc]),
+        content:               hash[:content],
+        content_map:           hash[:contentMap],
+        context:               parser.parse_value(hash[:context]),
+        duration:              hash[:duration],
+        end_time:              hash[:endTime],
+        generator:             parser.parse_value(hash[:generator]),
+        icon:                  parser.parse_value(hash[:icon]),
+        id:                    hash[:id],
+        image:                 parser.parse_value(hash[:image]),
+        in_reply_to:           parser.parse_value(hash[:inReplyTo]),
+        json_ld_context:       hash[:@context],
+        likes:                 parser.parse_value(hash[:likes]),
+        location:              parser.parse_value(hash[:location]),
+        media_type:            hash[:mediaType],
+        name:                  hash[:name],
+        name_map:              hash[:nameMap],
+        preview:               parser.parse_value(hash[:preview]),
+        published:             hash[:published],
+        replies:               parser.parse_value(hash[:replies]),
+        sensitive:             hash[:sensitive],
+        shares:                parser.parse_value(hash[:shares]),
+        source:                hash[:source],
+        start_time:            hash[:startTime],
+        summary:               hash[:summary],
+        summary_map:           hash[:summaryMap],
+        tag:                   parser.parse_value(hash[:tag]),
+        to:                    parser.parse_value(hash[:to]),
+        type:                  hash[:type] || self::TYPE,
+        updated:               hash[:updated],
+        url:                   parser.parse_value(hash[:url])
+      }
+    end
+
     attr_reader :additional_properties,
                 :attachment,
                 :attributed_to,

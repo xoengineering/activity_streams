@@ -6,4 +6,12 @@ RSpec.describe ActivityStreams do
   it 'has a semver version' do
     expect(described_class::VERSION).to match(/\A\d+\.\d+\.\d+\z/)
   end
+
+  describe '.parse' do
+    it 'parses JSON into an object' do
+      object = described_class.parse('{"type":"Object","id":"https://example.com/objects/1"}')
+
+      expect(object).to eq(ActivityStreams::Object.new(id: 'https://example.com/objects/1'))
+    end
+  end
 end
