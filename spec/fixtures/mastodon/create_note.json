@@ -1,0 +1,90 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    {
+      "ostatus": "http://ostatus.org#",
+      "atomUri": "ostatus:atomUri",
+      "inReplyToAtomUri": "ostatus:inReplyToAtomUri",
+      "conversation": "ostatus:conversation",
+      "sensitive": "as:sensitive",
+      "toot": "http://joinmastodon.org/ns#",
+      "votersCount": "toot:votersCount",
+      "blurhash": "toot:blurhash",
+      "focalPoint": {
+        "@container": "@list",
+        "@id": "toot:focalPoint"
+      },
+      "Hashtag": "as:Hashtag"
+    }
+  ],
+  "id": "https://example.com/users/alice/statuses/113571234567890123/activity",
+  "type": "Create",
+  "actor": "https://example.com/users/alice",
+  "published": "2026-11-30T18:24:05Z",
+  "to": [
+    "https://www.w3.org/ns/activitystreams#Public"
+  ],
+  "cc": [
+    "https://example.com/users/alice/followers",
+    "https://example.org/users/bob"
+  ],
+  "object": {
+    "id": "https://example.com/users/alice/statuses/113571234567890123",
+    "type": "Note",
+    "published": "2026-11-30T18:24:05Z",
+    "url": "https://example.com/@alice/113571234567890123",
+    "attributedTo": "https://example.com/users/alice",
+    "to": [
+      "https://www.w3.org/ns/activitystreams#Public"
+    ],
+    "cc": [
+      "https://example.com/users/alice/followers",
+      "https://example.org/users/bob"
+    ],
+    "sensitive": false,
+    "atomUri": "https://example.com/users/alice/statuses/113571234567890123",
+    "inReplyToAtomUri": null,
+    "conversation": "tag:example.com,2026-11-30:objectId=4567890:objectType=Conversation",
+    "content": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://example.org/@bob\" class=\"u-url mention\">@<span>bob</span></a></span> look at this <a href=\"https://example.com/tags/sunset\" class=\"mention hashtag\" rel=\"tag\">#<span>sunset</span></a></p>",
+    "contentMap": {
+      "en": "<p><span class=\"h-card\" translate=\"no\"><a href=\"https://example.org/@bob\" class=\"u-url mention\">@<span>bob</span></a></span> look at this <a href=\"https://example.com/tags/sunset\" class=\"mention hashtag\" rel=\"tag\">#<span>sunset</span></a></p>"
+    },
+    "attachment": [
+      {
+        "type": "Document",
+        "mediaType": "image/jpeg",
+        "url": "https://example.com/system/media_attachments/files/113/571/234/567/890/123/original/0123456789abcdef.jpg",
+        "name": "The sun setting over the ocean, orange sky",
+        "blurhash": "UBL_:rOpGG-oBUNG,qRj2so|=eE1w^n4S5NH",
+        "focalPoint": [
+          -0.25,
+          0.5
+        ],
+        "width": 1920,
+        "height": 1080
+      }
+    ],
+    "tag": [
+      {
+        "type": "Mention",
+        "href": "https://example.org/users/bob",
+        "name": "@bob@example.org"
+      },
+      {
+        "type": "Hashtag",
+        "href": "https://example.com/tags/sunset",
+        "name": "#sunset"
+      }
+    ],
+    "replies": {
+      "id": "https://example.com/users/alice/statuses/113571234567890123/replies",
+      "type": "Collection",
+      "first": {
+        "type": "CollectionPage",
+        "next": "https://example.com/users/alice/statuses/113571234567890123/replies?only_other_accounts=true&page=true",
+        "partOf": "https://example.com/users/alice/statuses/113571234567890123/replies",
+        "items": []
+      }
+    }
+  }
+}
