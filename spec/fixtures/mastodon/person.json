@@ -1,0 +1,102 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/activitystreams",
+    "https://w3id.org/security/v1",
+    {
+      "manuallyApprovesFollowers": "as:manuallyApprovesFollowers",
+      "toot": "http://joinmastodon.org/ns#",
+      "featured": {
+        "@id": "toot:featured",
+        "@type": "@id"
+      },
+      "featuredTags": {
+        "@id": "toot:featuredTags",
+        "@type": "@id"
+      },
+      "alsoKnownAs": {
+        "@id": "as:alsoKnownAs",
+        "@type": "@id"
+      },
+      "movedTo": {
+        "@id": "as:movedTo",
+        "@type": "@id"
+      },
+      "schema": "http://schema.org#",
+      "PropertyValue": "schema:PropertyValue",
+      "value": "schema:value",
+      "discoverable": "toot:discoverable",
+      "suspended": "toot:suspended",
+      "memorial": "toot:memorial",
+      "indexable": "toot:indexable",
+      "attributionDomains": {
+        "@id": "toot:attributionDomains",
+        "@type": "@id"
+      },
+      "Emoji": "toot:Emoji",
+      "focalPoint": {
+        "@container": "@list",
+        "@id": "toot:focalPoint"
+      }
+    }
+  ],
+  "id": "https://example.com/users/alice",
+  "type": "Person",
+  "following": "https://example.com/users/alice/following",
+  "followers": "https://example.com/users/alice/followers",
+  "inbox": "https://example.com/users/alice/inbox",
+  "outbox": "https://example.com/users/alice/outbox",
+  "featured": "https://example.com/users/alice/collections/featured",
+  "featuredTags": "https://example.com/users/alice/collections/tags",
+  "preferredUsername": "alice",
+  "name": "Alice :blobcat:",
+  "summary": "<p>Writes software. Likes sunsets.</p>",
+  "url": "https://example.com/@alice",
+  "manuallyApprovesFollowers": false,
+  "discoverable": true,
+  "indexable": true,
+  "published": "2022-11-05T00:00:00Z",
+  "memorial": false,
+  "publicKey": {
+    "id": "https://example.com/users/alice#main-key",
+    "owner": "https://example.com/users/alice",
+    "publicKeyPem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAexampleexampleexample\nexampleexampleexampleexampleexampleexampleexampleexampleexample\n-----END PUBLIC KEY-----\n"
+  },
+  "tag": [
+    {
+      "id": "https://example.com/emojis/42",
+      "type": "Emoji",
+      "name": ":blobcat:",
+      "updated": "2024-03-14T09:26:53Z",
+      "icon": {
+        "type": "Image",
+        "mediaType": "image/png",
+        "url": "https://example.com/system/custom_emojis/images/000/000/042/original/blobcat.png"
+      }
+    }
+  ],
+  "attachment": [
+    {
+      "type": "PropertyValue",
+      "name": "Website",
+      "value": "<a href=\"https://example.org\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">example.org</span><span class=\"invisible\"></span></a>"
+    },
+    {
+      "type": "PropertyValue",
+      "name": "Pronouns",
+      "value": "she/her"
+    }
+  ],
+  "endpoints": {
+    "sharedInbox": "https://example.com/inbox"
+  },
+  "icon": {
+    "type": "Image",
+    "mediaType": "image/png",
+    "url": "https://example.com/system/accounts/avatars/000/000/001/original/avatar.png"
+  },
+  "image": {
+    "type": "Image",
+    "mediaType": "image/jpeg",
+    "url": "https://example.com/system/accounts/headers/000/000/001/original/header.jpg"
+  }
+}
