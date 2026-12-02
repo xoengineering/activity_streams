@@ -36,3 +36,4 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - `ActivityStreams::OrderedCollectionPage` with CollectionPage's properties and `startIndex`
 - `ActivityStreams::Actor` abstract base with ActivityPub, Security (`publicKey`), and Mastodon actor properties
 - Actor types: Application, Group, Organization, Person, Service
+- Link types: Hashtag, Mention

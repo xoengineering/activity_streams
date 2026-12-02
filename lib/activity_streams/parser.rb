@@ -65,6 +65,7 @@ module ActivityStreams
       when 'Flag'                  then ActivityStreams::Flag
       when 'Follow'                then ActivityStreams::Follow
       when 'Group'                 then ActivityStreams::Group
+      when 'Hashtag'               then ActivityStreams::Hashtag
       when 'Ignore'                then ActivityStreams::Ignore
       when 'Image'                 then ActivityStreams::Image
       when 'IntransitiveActivity'  then ActivityStreams::IntransitiveActivity
@@ -74,6 +75,7 @@ module ActivityStreams
       when 'Like'                  then ActivityStreams::Like
       when 'Link'                  then ActivityStreams::Link
       when 'Listen'                then ActivityStreams::Listen
+      when 'Mention'               then ActivityStreams::Mention
       when 'Move'                  then ActivityStreams::Move
       when 'Note'                  then ActivityStreams::Note
       when 'Object'                then ActivityStreams::Object

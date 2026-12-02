@@ -33,8 +33,15 @@ RSpec.describe ActivityStreams::Parser do
       expect(attachment.width).to eq(1920)
     end
 
-    it 'keeps the tag types' do
-      expect(create.object.tag.map(&:type)).to eq(%w[Mention Hashtag])
+    it 'parses the tags as a Mention and a Hashtag' do
+      mention, hashtag = create.object.tag
+
+      expect(mention).to be_a(ActivityStreams::Mention)
+      expect(mention.href).to eq('https://example.org/users/bob')
+      expect(mention.name).to eq('@bob@example.org')
+      expect(hashtag).to be_a(ActivityStreams::Hashtag)
+      expect(hashtag.href).to eq('https://example.com/tags/sunset')
+      expect(hashtag.name).to eq('#sunset')
     end
 
     it 'round-trips to the same JSON' do
