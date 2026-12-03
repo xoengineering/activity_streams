@@ -134,6 +134,22 @@ All actor types inherit from `ActivityStreams::Actor`, an abstract base (not an 
 holding the ActivityPub actor properties (`inbox`, `outbox`, `followers`, …)
 and Mastodon's (`publicKey`, `featured`, `manuallyApprovesFollowers`, `discoverable`, …).
 
+## Prior art: `activity_streams` 0.2.x
+
+This gem takes over the `activity_streams` name on RubyGems from
+[Ruben Fonseca's gem](https://github.com/webcracy/activity_streams)
+(versions 0.0.0–0.2.2, last released in 2010).
+It is a new codebase, not a fork, and it is **not backward compatible**:
+
+- 0.2.x parses the earlier [ActivityStreams 1.0](http://activitystrea.ms/specs/json/1.0/) format,
+  from Atom XML (`ActivityStreams::Feed.from_xml`) and the JSON of that era (`ActivityStreams::Feed.from_json`).
+  It returns `Hashie::Mash` entries with `verbs`, `objects`, and `actor`.
+- 1.0.0 and later parse ActivityStreams 2.0 JSON-LD with `ActivityStreams.parse`.
+  There is no `Feed` class and no Atom/XML support.
+
+It is not a drop-in replacement, and the 0.2.x test suite does not run against it.
+If you depend on 0.2.x, pin it: `gem 'activity_streams', '~> 0.2.2'`.
+
 ## Development
 
 ```sh
