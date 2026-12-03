@@ -7,6 +7,11 @@ and this gem uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- **Breaking:** new codebase for ActivityStreams 2.0. It is not compatible with the
+  ActivityStreams 1.0 `activity_streams` gem (0.2.2 and earlier). See the README.
+
 ### Added
 
 - Gem scaffold
