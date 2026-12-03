@@ -144,7 +144,7 @@ It is a new codebase, not a fork, and it is **not backward compatible**:
 - 0.2.x parses the earlier [ActivityStreams 1.0](http://activitystrea.ms/specs/json/1.0/) format,
   from Atom XML (`ActivityStreams::Feed.from_xml`) and the JSON of that era (`ActivityStreams::Feed.from_json`).
   It returns `Hashie::Mash` entries with `verbs`, `objects`, and `actor`.
-- 0.3.0 and later parse ActivityStreams 2.0 JSON-LD with `ActivityStreams.parse`.
+- 1.0.0 and later parse ActivityStreams 2.0 JSON-LD with `ActivityStreams.parse`.
   There is no `Feed` class and no Atom/XML support.
 
 It is not a drop-in replacement, and the 0.2.x test suite does not run against it.
